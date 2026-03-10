@@ -1,0 +1,16 @@
+# local secrets
+.env
+appsettings.*.json
+!appsettings.json
+
+# build output
+bin/
+obj/
+
+# IDE files
+.vs/
+*.user
+*.suo
+
+# frontend deps
+node_modules/
